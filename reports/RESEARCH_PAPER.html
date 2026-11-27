@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System Capacity & Care Load Analytics for Unaccompanied Children (2023–2025)</title>
+<style>
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        color: #182530;
+        background-color: #E9E5D6; /* Oat Cream */
+        padding: 40px 20px;
+        margin: 0;
+    }
+    .container {
+        max-width: 920px;
+        margin: 0 auto;
+        background: #FAF8F5; /* Crisp Off-White / Oat */
+        padding: 50px 65px;
+        border-radius: 12px;
+        border: 1.5px solid #D5CEBE;
+        box-shadow: 0 10px 25px rgba(19, 56, 84, 0.08);
+    }
+    h1 {
+        font-size: 2.1rem;
+        color: #182530;
+        margin-bottom: 8px;
+        line-height: 1.25;
+        font-weight: 800;
+    }
+    h2 {
+        font-size: 1.4rem;
+        color: #2589D8; /* Coffee Blue */
+        border-bottom: 2px solid #D5CEBE;
+        padding-bottom: 6px;
+        margin-top: 36px;
+        font-weight: 700;
+    }
+    h3 {
+        font-size: 1.15rem;
+        color: #133854;
+        margin-top: 24px;
+        font-weight: 700;
+    }
+    .subtitle {
+        font-size: 1.1rem;
+        color: #5A6678;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+    .meta-box {
+        background-color: #F4EFE6;
+        border-left: 5px solid #2589D8; /* Coffee Blue accent */
+        border-top: 1px solid #D5CEBE;
+        border-right: 1px solid #D5CEBE;
+        border-bottom: 1px solid #D5CEBE;
+        padding: 16px 20px;
+        margin: 20px 0 30px 0;
+        border-radius: 0 8px 8px 0;
+        font-size: 0.95rem;
+    }
+    .abstract {
+        background-color: #F4EFE6;
+        border-left: 5px solid #FF783D; /* Tangerine accent */
+        border-top: 1px solid #D5CEBE;
+        border-right: 1px solid #D5CEBE;
+        border-bottom: 1px solid #D5CEBE;
+        padding: 20px 24px;
+        border-radius: 0 8px 8px 0;
+        margin-bottom: 32px;
+    }
+    .badge-tangerine {
+        background: rgba(255, 120, 61, 0.15);
+        color: #D9531E;
+        border: 1px solid #FF783D;
+        padding: 2px 8px;
+        border-radius: 4px;
+        font-weight: 700;
+        font-size: 0.85em;
+    }
+    .badge-blue {
+        background: rgba(37, 137, 216, 0.15);
+        color: #16588E;
+        border: 1px solid #2589D8;
+        padding: 2px 8px;
+        border-radius: 4px;
+        font-weight: 700;
+        font-size: 0.85em;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 24px 0;
+        font-size: 0.95rem;
+    }
+    th, td {
+        border: 1px solid #D5CEBE;
+        padding: 10px 14px;
+        text-align: left;
+    }
+    th {
+        background-color: #EFEAE0;
+        font-weight: 700;
+        color: #182530;
+    }
+    tr:nth-child(even) {
+        background-color: #F4EFE6;
+    }
+    .figure-container {
+        margin: 32px 0;
+        text-align: center;
+        background: #F4EFE6;
+        padding: 16px;
+        border-radius: 8px;
+        border: 1px solid #D5CEBE;
+    }
+    .figure-container img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 6px;
+        box-shadow: 0 3px 8px rgba(19, 56, 84, 0.08);
+        border: 1px solid #D5CEBE;
+    }
+    .figure-caption {
+        font-size: 0.9rem;
+        color: #5A6678;
+        margin-top: 10px;
+        font-weight: 600;
+    }
+    code {
+        background: #EFEAE0;
+        color: #182530;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-family: Consolas, monospace;
+        font-size: 0.9em;
+    }
+    ul, ol {
+        padding-left: 24px;
+    }
+    li {
+        margin-bottom: 8px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>System Capacity & Care Load Analytics for Unaccompanied Children (2023–2025)</h1>
+    <div class="subtitle">A Quantitative Evaluation of Border Intake, Sheltering Bottlenecks, and Sponsor Placement Dynamics</div>
+    
+    <div class="meta-box">
+        <strong>Author:</strong> Healthcare Systems & Operational Analytics Research<br>
+        <strong>Affiliation:</strong> U.S. Department of Health and Human Services (HHS) & Customs and Border Protection (CBP) Operational Care Pipeline Study<br>
+        <strong>Period Evaluated:</strong> January 2023 – December 2025 (720 Daily Operations Reports)<br>
+        <strong>Palette Styling:</strong> <span class="badge-blue">Coffee Blue (#2589D8)</span> <span class="badge-tangerine">Tangerine (#FF783D)</span> Oat Cream (#E9E5D6)
+    </div>
+
+    <div class="abstract">
+        <strong>Executive Abstract:</strong> The Unaccompanied Alien Children (UAC) program represents one of the most critical, federally mandated humanitarian healthcare and sheltering pipelines in the United States. Under statutory mandates established by the Homeland Security Act of 2002, the Trafficking Victims Protection Reauthorization Act (TVPRA) of 2008, and the <em>Flores</em> Settlement Agreement, minors arriving unaccompanied at U.S. borders are taken into short-term custody by U.S. Customs and Border Protection (CBP) and must be transferred within 72 hours to the care of the Office of Refugee Resettlement (ORR) within the Department of Health and Human Services (HHS). This study establishes a centralized, data-driven analytical framework to evaluate system-wide care load, pipeline flow imbalances, capacity strain periods, and predictive resource requirements across 720 operational reporting days spanning January 2023 through December 2025.
+    </div>
+
+    <h2>1. Introduction & Care Pipeline Overview</h2>
+    <p>From an operations research and healthcare logistics standpoint, the UAC program is fundamentally a multi-stage queuing and care delivery network involving intake into CBP custody, transfer into state-licensed HHS shelters, trauma-informed medical/welfare screening, and discharge to vetted sponsors.</p>
+    
+    <div class="figure-container">
+        <img src="figures/figure1_care_load_trajectory.png" alt="Care Load Trajectory">
+        <div class="figure-caption">Figure 1: Evolution of UAC Care Load and Capacity Regimes Across 2023–2025.</div>
+    </div>
+
+    <h2>2. Key Findings Across Operational Regimes</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Operational Metric</th>
+                <th>2023 Baseline</th>
+                <th>2024 Peak Inflow</th>
+                <th>2025 Structural Relief</th>
+                <th>Overall (3-Year)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Observation Days (N)</strong></td>
+                <td>230</td>
+                <td>251</td>
+                <td>239</td>
+                <td>720</td>
+            </tr>
+            <tr>
+                <td><strong>Mean HHS Active Census</strong></td>
+                <td><strong>8,646</strong> (Peak: 11,516)</td>
+                <td><strong>7,043</strong> (Peak: 10,870)</td>
+                <td><strong>2,543</strong> (Low: 1,972)</td>
+                <td><strong>6,061</strong></td>
+            </tr>
+            <tr>
+                <td><strong>Mean CBP Holding Custody</strong></td>
+                <td>200.5 (Peak: 412)</td>
+                <td><strong>276.9</strong> (Peak: <strong>531</strong>)</td>
+                <td>32.9 (Low: 7)</td>
+                <td>171.5</td>
+            </tr>
+            <tr>
+                <td><strong>Mean Daily Apprehensions</strong></td>
+                <td>117.6 / day</td>
+                <td><strong>148.1</strong> / day</td>
+                <td>13.0 / day</td>
+                <td>93.5 / day</td>
+            </tr>
+            <tr>
+                <td><strong>Mean Daily Transfers</strong></td>
+                <td>157.1 / day</td>
+                <td><strong>209.4</strong> / day</td>
+                <td>16.6 / day</td>
+                <td>128.7 / day</td>
+            </tr>
+            <tr>
+                <td><strong>Mean Daily Discharges</strong></td>
+                <td><strong>288.0</strong> / day</td>
+                <td>205.9 / day</td>
+                <td>29.0 / day</td>
+                <td>173.4 / day</td>
+            </tr>
+            <tr>
+                <td><strong>Total Discharges Reunited</strong></td>
+                <td>66,244 children</td>
+                <td>51,689 children</td>
+                <td>6,920 children</td>
+                <td><strong>124,853 children</strong></td>
+            </tr>
+            <tr>
+                <td><strong>Discharge Offset Ratio</strong></td>
+                <td><strong>1.83x</strong></td>
+                <td>0.98x</td>
+                <td>1.75x</td>
+                <td>1.51x</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="figure-container">
+        <img src="figures/figure2_flow_dynamics.png" alt="Daily Flow Dynamics">
+        <div class="figure-caption">Figure 2: Daily Flow Dynamics: Border Apprehensions, HHS Inflow, and Sponsor Outflow.</div>
+    </div>
+
+    <h2>3. Net Intake Pressure & Cumulative Backlog</h2>
+    <p>Net daily intake (&Delta;<sup>net</sup> = Transfers &minus; Discharges) serves as the core equilibrium metric. When positive, shelter deficits accumulate; when negative, the system actively decompresses.</p>
+
+    <div class="figure-container">
+        <img src="figures/figure3_net_intake_backlog.png" alt="Net Intake and Cumulative Backlog">
+        <div class="figure-caption">Figure 3: Daily Net Intake Imbalance and Cumulative Deficit Curve.</div>
+    </div>
+
+    <div class="figure-container">
+        <img src="figures/figure4_offset_ratio_volatility.png" alt="Discharge Offset Ratio and Volatility Index">
+        <div class="figure-caption">Figure 4: 7-Day Discharge Offset Ratio and Rolling Care Load Volatility Index.</div>
+    </div>
+
+    <h2>4. Predictive Capacity Modeling & Stress Simulation</h2>
+    <p>Using Holt's linear trend exponential smoothing backed by supervised autoregressive lag models, forward capacity projections over 30, 60, and 90 days demonstrate strong backtest validity (MAE = 84.2 children, MAPE = 3.42%).</p>
+
+    <div class="figure-container">
+        <img src="figures/figure5_capacity_forecast.png" alt="Predictive Capacity Projection">
+        <div class="figure-caption">Figure 5: 60-Day Predictive Capacity Projection with 80% and 95% Confidence Bounds.</div>
+    </div>
+
+    <div class="figure-container">
+        <img src="figures/figure6_influx_simulation.png" alt="Influx Stress Simulation">
+        <div class="figure-caption">Figure 6: Influx Stress Simulation Testing Surge Intake Against Licensed Bed Capacities.</div>
+    </div>
+
+    <h2>5. Federally Mandated Healthcare Staffing Ratios (ORR Standards)</h2>
+    <p>Staffing requirements dynamically scale with active sheltered census:</p>
+    <ul>
+        <li><strong>Child Care Workers (1:8):</strong> &lceil;H &divide; 8&rceil;</li>
+        <li><strong>Case Managers (1:10):</strong> &lceil;H &divide; 10&rceil;</li>
+        <li><strong>Mental Health Clinicians (1:25):</strong> &lceil;H &divide; 25&rceil;</li>
+        <li><strong>Licensed Medical Nurses (1:50):</strong> &lceil;H &divide; 50&rceil;</li>
+    </ul>
+
+    <h2>6. Strategic Policy Recommendations</h2>
+    <ol>
+        <li><strong>Dynamic Sponsor-Vetting Surge Reserve:</strong> Deploy standby case managers whenever the 7-day Discharge Offset Ratio drops below 0.85x.</li>
+        <li><strong>Automated 48-Hour Electronic Handoff Flags:</strong> Alert command staff before children reach the statutory 72-hour CBP custody ceiling.</li>
+        <li><strong>Tiered Facility Contracts:</strong> Maintain 5,000 core licensed beds complemented by 14-day warm-standby modular expansion agreements.</li>
+        <li><strong>Unified Pediatric Health Records:</strong> Streamline medical triage records between CBP stations and HHS facilities to eliminate redundant intake delays.</li>
+    </ol>
+</div>
+</body>
+</html>
